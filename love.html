@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forever 💕</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  background:linear-gradient(135deg,#ff4da6,#ff1a75);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  font-family:'Poppins',sans-serif;
+  color:white;
+  overflow:hidden;
+}
+
+.container{
+  animation:fadeIn 3s ease-in-out;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(40px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+h1{
+  font-family:'Great Vibes',cursive;
+  font-size:70px;
+  margin-bottom:20px;
+}
+
+p{
+  font-size:22px;
+  max-width:600px;
+  margin:auto;
+}
+
+.heart{
+  position:absolute;
+  bottom:-20px;
+  font-size:25px;
+  animation:float 6s linear infinite;
+}
+@keyframes float{
+  0%{transform:translateY(0);}
+  100%{transform:translateY(-100vh);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>I Love You Raf 💖</h1>
+  <p>
+    You are my world, my happiness, my peace. <br>
+    I choose you today, tomorrow and forever. <br>
+    Always yours, <br>
+    <b>Rachu 💕</b>
+  </p>
+</div>
+
+<script>
+for(let i=0;i<50;i++){
+  let heart=document.createElement("div");
+  heart.className="heart";
+  heart.innerHTML="💗";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.animationDuration=(Math.random()*3+4)+"s";
+  document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
